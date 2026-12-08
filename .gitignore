@@ -7,3 +7,4 @@ node_modules/
 uploads/
 chroma_db/
 .vscode/
+healthcare.db
